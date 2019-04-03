@@ -44,9 +44,10 @@ For our app, we completed preparation steps 1 through 6 before lab. Once prepare
 * 2x - two textboxes with horizontal arrangements with a solution display in the second space
 
 For each component listed above, we used the corresponding properties tab to edit them as we wanted. After this, we opened the blocks page. Here we had to code the camera, camera display, and button to solve. To do so we coded:
-	* when the button was clicked, the camera was called to take picture
-	* when the camera took the picture, set the image display as the image taken 
-	* when the button to solve was clicked, set the text solutions as the equations to solve the quadratic equation.
+
+* when the button was clicked, the camera was called to take picture
+* when the camera took the picture, set the image display as the image taken 
+* when the button to solve was clicked, set the text solutions as the equations to solve the quadratic equation.
 
 Once this was done being coded, the app was tested.
 
