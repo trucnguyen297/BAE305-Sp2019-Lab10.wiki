@@ -57,10 +57,14 @@ Once this was done being coded, the app was tested.
 * Laptop
 
 # Test Procedures
-1.To start testing, make sure you have a started app. 
+1. To start testing, make sure you have a started app. 
+
 2. To test, decide which component you are going to test. 
+
 3. Do what the component asks on the device. For example, if the component is a button, click the button and see if clicking the button does what you coded it to do. 
+
 4. Repeat steps 2 and 3 until all the components are tested. 
+
 5. If all the components are tested and prove to be successful, make sure that the app does what you set out to do. If it does, you have a successful app. 
 
 # Test Results
