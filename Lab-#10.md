@@ -26,10 +26,14 @@ The purpose of this lab was to learn a simple method of creating programs or “
 
 9. Repeat steps 7 & 8 until you have the device screen you want. Note that the screen will change in real time if the device stays connected to the same internet network as the laptop. 
  
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab10/blob/master/Design.png)
+
 10. To edit the code, go to the top right of the webpage and click Blocks. 
 
 11. Using the left-hand column labeled blocks, drag and drop code commands so that you can define what the device screen will do when interacted with. Note: if you need help, scroll over the block and it will tell you what the command will do. The pieces that you drag and drop into the workspace should fit together like puzzle pieces. If they do not, the code will not run successfully. Also note that you should work on one component at a time. 
  
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab10/blob/master/Blocks.png)
+
 12. Test each component one at a time until you complete coding the whole app. 
 
 For our app, we completed preparation steps 1 through 6 before lab. Once prepared, we dragged and dropped components from the palette or left-hand column of the designer screen. Specifically, we used:	
