@@ -1,4 +1,4 @@
-# Lab  - 
+# Lab  - Android Lab
 
 # By: Kayla Danicki and Truc Nguyen
 # Summary
