@@ -33,14 +33,15 @@ The purpose of this lab was to learn a simple method of creating programs or “
 12. Test each component one at a time until you complete coding the whole app. 
 
 For our app, we completed preparation steps 1 through 6 before lab. Once prepared, we dragged and dropped components from the palette or left-hand column of the designer screen. Specifically, we used:	
-	* 1x - textbox commanding to take a picture of the person’s quadratic equation. 
-	* 1x – button commanding to take the picture
-	* 1x - image display box
-	* 1x – textbox to display the format of the quadratic equation
-	* 1x – textbox commanding to insert the coefficients of the quadratic function   
-	* 3x - two textboxes with horizontal arrangement and second text box input feature 
-	* 1x - button commanding to click to solve 
-	* 2x - two textboxes with horizontal arrangements with a solution display in the second space
+	
+* 1x - textbox commanding to take a picture of the person’s quadratic equation. 
+* 1x – button commanding to take the picture
+* 1x - image display box
+* 1x – textbox to display the format of the quadratic equation
+* 1x – textbox commanding to insert the coefficients of the quadratic function   
+* 3x - two textboxes with horizontal arrangement and second text box input feature 
+* 1x - button commanding to click to solve 
+* 2x - two textboxes with horizontal arrangements with a solution display in the second space
 
 For each component listed above, we used the corresponding properties tab to edit them as we wanted. After this, we opened the blocks page. Here we had to code the camera, camera display, and button to solve. To do so we coded:
 	* when the button was clicked, the camera was called to take picture
