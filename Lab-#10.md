@@ -8,7 +8,7 @@ The purpose of this lab was to learn a simple method of creating programs or “
 * MIT App Inventor on Android Device
 * Laptop to run MIT APP INVENTOR
 # Assembly Procedures
-1.To prepare for this lab, we had to setup a computer capable of running the MIT App Inventor. To do this, we followed the process listed at http://appinventor.mit.edu/explore/ai2/setup.html .
+1. To prepare for this lab, we had to setup a computer capable of running the MIT App Inventor. To do this, we followed the process listed at http://appinventor.mit.edu/explore/ai2/setup.html .
 
 2. Basically, what we needed was a computer that had access to the same internet network as the android device. 
 
