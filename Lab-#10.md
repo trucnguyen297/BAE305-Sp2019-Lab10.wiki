@@ -55,6 +55,8 @@ For each component listed above, we used the corresponding properties tab to edi
 
 Once this was done being coded, the app was tested.
 
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab10/master/Screenshot_20190404-191537.jpg)
+
 # Test Equipment
 * Android Device 
 * Internet Network 
